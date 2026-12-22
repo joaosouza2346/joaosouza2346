@@ -43,14 +43,27 @@
 <h2>Stack &amp; Ferramentas</h2>
 
 <div align="center">
-  <img
-    src="https://skillicons.dev/icons?i=py,js,nodejs,postgres,aws,gcloud,git,linux,mongodb,n8n,ts,ansible,terraform,docker&amp;perline=15"
-    alt="Python, JavaScript, Node.js, PostgreSQL, AWS, Google Cloud, Git, Linux, MongoDB, n8n, TypeScript, Ansible, Terraform e Docker"
-  />
-  <img
-    src="https://img.shields.io/badge/Claude%20Code-181717?style=for-the-badge&amp;logo=anthropic&amp;logoColor=white"
-    alt="Claude Code"
-  />
+  <p>
+    <a href="https://icons8.com/icon/fpGM2cINbbu4/google-cloud" target="_blank" title="Google Cloud">
+      <img src="https://img.icons8.com/color/48/google-cloud.png" width="44" height="44" alt="Google Cloud" />
+    </a>
+    <img src="https://img.icons8.com/color/48/python--v1.png" width="44" height="44" alt="Python" />
+    <img src="https://img.icons8.com/color/48/javascript--v1.png" width="44" height="44" alt="JavaScript" />
+    <img src="https://img.icons8.com/color/48/nodejs.png" width="44" height="44" alt="Node.js" />
+    <img src="https://img.icons8.com/color/48/postgreesql.png" width="44" height="44" alt="PostgreSQL" />
+    <img src="https://img.icons8.com/color/48/amazon-web-services.png" width="44" height="44" alt="AWS" />
+    <img src="https://img.icons8.com/color/48/git.png" width="44" height="44" alt="Git" />
+    <img src="https://img.icons8.com/color/48/linux--v1.png" width="44" height="44" alt="Linux" />
+    <img src="https://img.icons8.com/color/48/mongodb.png" width="44" height="44" alt="MongoDB" />
+    <img src="https://img.icons8.com/color/48/typescript.png" width="44" height="44" alt="TypeScript" />
+    <img src="https://img.icons8.com/color/48/ansible.png" width="44" height="44" alt="Ansible" />
+    <img src="https://img.icons8.com/color/48/terraform.png" width="44" height="44" alt="Terraform" />
+    <img src="https://img.icons8.com/color/48/docker.png" width="44" height="44" alt="Docker" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&amp;logo=n8n&amp;logoColor=white" alt="n8n" />
+    <img src="https://img.shields.io/badge/Claude%20Code-181717?style=for-the-badge&amp;logo=anthropic&amp;logoColor=white" alt="Claude Code" />
+  </p>
 </div>
 
 <hr />
