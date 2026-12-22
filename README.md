@@ -59,6 +59,32 @@
     <img src="https://img.icons8.com/color/48/ansible.png" width="44" height="44" alt="Ansible" />
     <img src="https://img.icons8.com/color/48/terraform.png" width="44" height="44" alt="Terraform" />
     <img src="https://img.icons8.com/color/48/docker.png" width="44" height="44" alt="Docker" />
+    <div align="center">
+  <p>
+    <a href="https://dashboardicons.com/icons/n8n" target="_blank" title="n8n">
+      <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/n8n.svg" width="44" height="44" alt="n8n" />
+    </a>
+    <a href="https://commons.wikimedia.org/wiki/File:Claude-ai-icon.svg" target="_blank" title="Claude">
+      <img src="./assets/claude-ai-icon.svg" width="44" height="44" alt="Claude" />
+    </a>
+    <a href="https://www.postman.com/" target="_blank" title="Postman">
+      <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/postman.svg" width="44" height="44" alt="Postman" />
+    </a>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" title="HTML5">
+      <img src="https://img.icons8.com/color/48/html-5--v1.png" width="44" height="44" alt="HTML5" />
+    </a>
+    <a href="https://redis.io/" target="_blank" title="Redis">
+      <img src="https://img.icons8.com/color/48/redis--v1.png" width="44" height="44" alt="Redis" />
+    </a>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&amp;logo=n8n&amp;logoColor=white" alt="n8n" />
+    <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&amp;logo=anthropic&amp;logoColor=white" alt="Claude" />
+    <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&amp;logo=postman&amp;logoColor=white" alt="Postman" />
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5" />
+    <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis" />
+  </p>
+</div>
   </p>
   <p>
     <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&amp;logo=n8n&amp;logoColor=white" alt="n8n" />
@@ -103,6 +129,7 @@
   </a>
   <a href="https://www.credly.com/users/joao-pedro-de-souza-silva.75cbee89/badges" target="_blank">
     <img src="https://img.shields.io/badge/AWS%20re%2FStart-Graduate-232F3E?style=for-the-badge&amp;logo=amazonaws&amp;logoColor=white" alt="AWS re/Start" />
+    
   </a>
 </div>
 
