@@ -1,7 +1,4 @@
 
-👩‍💻 OLÁ EU SOU O JOAO SOUZA
-
-
 <div align="center">
 
   <h1>Olá! Eu sou João Pedro de Souza Silva</h1>
@@ -47,22 +44,14 @@
 
 <div align="center">
   <img
-    src="https://skillicons.dev/icons?i=gcloud,aws,html,css,js,ts,react,nextjs,angular,nodejs,php,laravel,python,fastapi,postgres,mysql,mariadb,redis,docker,kubernetes,git,gitlab,jenkins,linux&amp;perline=24"
-    alt="Google Cloud, AWS e demais tecnologias em linha horizontal"
+    src="https://skillicons.dev/icons?i=py,js,nodejs,postgres,aws,gcloud,git,linux,mongodb,n8n,ts,ansible,terraform,docker&amp;perline=15"
+    alt="Python, JavaScript, Node.js, PostgreSQL, AWS, Google Cloud, Git, Linux, MongoDB, n8n, TypeScript, Ansible, Terraform e Docker"
+  />
+  <img
+    src="https://img.shields.io/badge/Claude%20Code-181717?style=for-the-badge&amp;logo=anthropic&amp;logoColor=white"
+    alt="Claude Code"
   />
 </div>
-
-<details>
-  <summary><strong>Ver detalhes adicionais de stack, bancos e automação</strong></summary>
-  <br />
-  <ul>
-    <li><strong>Frontend &amp; Estilos:</strong> HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Angular 2+, Bootstrap 5 e Tailwind CSS.</li>
-    <li><strong>Backend &amp; APIs:</strong> Node.js, PHP (PHP 8), Laravel, Python e FastAPI.</li>
-    <li><strong>Bancos de Dados:</strong> PostgreSQL, MySQL, MariaDB, DynamoDB e Redis.</li>
-    <li><strong>Cloud, Containers &amp; CI/CD:</strong> Google Cloud (`gcloud` / Cloud Shell), AWS, Docker, Kubernetes, Git (Git Flow), GitLab CI/CD, Jenkins e Linux (Debian/Ubuntu/WSL2).</li>
-    <li><strong>Automação &amp; Ferramentas:</strong> Tally.so, Airtable, Activepieces e Postman.</li>
-  </ul>
-</details>
 
 <hr />
 
@@ -84,4 +73,48 @@
   />
 </div>
 
-<hr
+<hr />
+
+<h2>Certificações &amp; Badges (Credly)</h2>
+
+<p>
+  Minhas credenciais verificadas de cloud e tecnologia ficam reunidas no <a href="https://www.credly.com/users/joao-pedro-de-souza-silva.75cbee89/badges" target="_blank"><strong>Credly</strong></a>, incluindo os 8 skill badges do <strong>Google Cloud Computing Foundations</strong> (parceria com a ACATE) e minha trajetória a partir do <strong>AWS re/Start</strong>.
+</p>
+
+<div align="center">
+  <a href="https://www.credly.com/users/joao-pedro-de-souza-silva.75cbee89/badges" target="_blank">
+    <img src="https://img.shields.io/badge/Ver%20Perfil%20no%20Credly-FF6B00?style=for-the-badge&amp;logo=credly&amp;logoColor=white" alt="Ver Perfil no Credly" />
+  </a>
+  <a href="https://www.credly.com/users/joao-pedro-de-souza-silva.75cbee89/badges" target="_blank">
+    <img src="https://img.shields.io/badge/Google%20Cloud%20Computing%20Foundations-8%20Skill%20Badges-4285F4?style=for-the-badge&amp;logo=google-cloud&amp;logoColor=white" alt="8 Skill Badges Google Cloud" />
+  </a>
+  <a href="https://www.credly.com/users/joao-pedro-de-souza-silva.75cbee89/badges" target="_blank">
+    <img src="https://img.shields.io/badge/AWS%20re%2FStart-Graduate-232F3E?style=for-the-badge&amp;logo=amazonaws&amp;logoColor=white" alt="AWS re/Start" />
+  </a>
+</div>
+
+<hr />
+
+<h2>Projetos em destaque</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Projeto</th>
+      <th>Descrição</th>
+      <th>Acesso</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>FastFood (Portfólio)</strong></td>
+      <td>Projeto web de demonstração voltado para apresentação de soluções full-stack e interface responsiva.</td>
+      <td><a href="https://joaosouza2346.github.io/fastfood" target="_blank">Ver projeto</a></td>
+    </tr>
+    <tr>
+      <td><strong>Repositórios no GitHub</strong></td>
+      <td>Códigos, APIs, automações e experimentos em desenvolvimento web, cloud e Linux.</td>
+      <td><a href="https://github.com/joaosouza2346" target="_blank">Explorar GitHub</a></td>
+    </tr>
+  </tbody>
+</table>
